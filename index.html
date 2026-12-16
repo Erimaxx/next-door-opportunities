@@ -6,186 +6,69 @@
 <meta name="theme-color" content="#087f5b">
 <title>Next Door Opportunities | Discover. Learn. Grow.</title>
 <style>
-:root{--g:#087f5b;--gd:#07543f;--pale:#eaf6ef;--ink:#17251e;--muted:#64736b;--bg:#f5f8f6;--line:#e1eae4;--white:#fff;--shadow:0 16px 40px #12382612}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}button,input{font:inherit}button{cursor:pointer}.hidden{display:none!important}.wrap{width:min(1120px,calc(100% - 32px));margin:auto}
-.top{background:var(--gd);color:#e8f5ee;text-align:center;padding:7px 12px;font-size:12px}
-header{background:#ffffffed;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5;backdrop-filter:blur(10px)}
-.nav{height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:10px;font-weight:850;letter-spacing:-.4px}.mark{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:var(--g);color:white;font-size:19px}
-nav{display:flex;gap:22px;color:#506157;font-weight:650;font-size:14px}nav a{text-decoration:none;color:inherit}.navbtns{display:flex;gap:9px}
-.btn{border:1px solid transparent;border-radius:999px;padding:10px 17px;font-weight:750;background:white;color:var(--gd)}.primary{background:var(--g);color:white}.outline{border-color:#cbdcd1}.small{padding:7px 12px;font-size:13px}
-main{padding:42px 0 70px}.hero{background:linear-gradient(120deg,#e9f6ee,#f8fbf9);border:1px solid #dcece2;border-radius:24px;padding:40px;display:grid;grid-template-columns:1.2fr .8fr;gap:25px;align-items:center}
-.kicker{font-size:12px;text-transform:uppercase;letter-spacing:1.6px;font-weight:850;color:var(--g)}h1{font-size:clamp(32px,5vw,52px);line-height:1.07;letter-spacing:-2px;margin:13px 0}h1 span{color:var(--g)}h2{font-size:26px;letter-spacing:-.7px;margin:6px 0 9px}h3{margin:0 0 6px}.muted{color:var(--muted)}.hero p{max-width:590px;color:var(--muted);font-size:17px}.hero-art{background:white;border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:var(--shadow)}.mini{display:flex;gap:12px;align-items:center;border-top:1px solid var(--line);padding:13px 0}.ico{width:42px;height:42px;border-radius:13px;background:var(--pale);display:grid;place-items:center;font-size:20px}
-.section{margin-top:40px}.sectionhead{display:flex;justify-content:space-between;align-items:end;margin-bottom:16px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.tile,.panel,.stat,.rolecard{background:white;border:1px solid var(--line);border-radius:17px;padding:20px;box-shadow:0 5px 20px #12382605}.tile p,.rolecard p{margin:5px 0 0;color:var(--muted);font-size:14px}.tag{display:inline-block;background:var(--pale);color:var(--gd);padding:4px 9px;border-radius:30px;font-size:11px;font-weight:800;margin-bottom:10px}
-.portal{display:grid;grid-template-columns:230px 1fr;gap:20px;align-items:start}.sidebar{background:white;border:1px solid var(--line);border-radius:18px;padding:17px;position:sticky;top:90px}.sideitem{display:block;text-align:left;width:100%;border:0;background:transparent;padding:11px 12px;border-radius:10px;color:#4d5d54;font-weight:650;margin:3px 0}.sideitem.active,.sideitem:hover{background:var(--pale);color:var(--gd)}.content{min-width:0}.welcome{display:flex;justify-content:space-between;gap:15px;align-items:center;margin-bottom:18px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}.stat strong{display:block;font-size:26px;color:var(--g)}.stat span{color:var(--muted);font-size:12px}.dashgrid{display:grid;grid-template-columns:1.2fr .8fr;gap:15px}.listrow{padding:13px 0;border-bottom:1px solid var(--line)}.listrow:last-child{border:0}.listrow small{color:var(--muted)}.role-switch{display:flex;gap:8px;flex-wrap:wrap}.role-switch button{border:1px solid var(--line);background:white;border-radius:30px;padding:8px 12px;font-size:12px;font-weight:750}.role-switch button.active{background:var(--g);color:white;border-color:var(--g)}
-.auth-wrap{max-width:720px;margin:0 auto}.authbox{background:white;border:1px solid var(--line);border-radius:22px;padding:28px;box-shadow:var(--shadow)}.authgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field{display:grid;gap:6px;margin:12px 0}.field label{font-size:13px;font-weight:750}.field input{width:100%;padding:12px;border:1px solid #d6e2da;border-radius:10px;background:#fbfdfb}.role-options{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:10px 0}.role-option{border:1px solid var(--line);border-radius:13px;padding:13px;display:flex;gap:9px;align-items:flex-start}.role-option input{accent-color:var(--g);margin-top:4px}.role-option b{display:block;font-size:13px}.role-option small{display:block;color:var(--muted);font-size:11px}.notice{padding:12px 14px;border-radius:12px;background:#fff8e7;color:#72530b;font-size:12px;margin:15px 0}.success{background:var(--pale);color:var(--gd);padding:12px;border-radius:12px;margin:12px 0}
-footer{background:#10291f;color:#d9e8df;padding:30px 0;font-size:13px}footer .wrap{display:flex;justify-content:space-between;gap:20px}
-@media(max-width:800px){nav{display:none}.hero{grid-template-columns:1fr;padding:27px}.grid{grid-template-columns:1fr 1fr}.portal{grid-template-columns:1fr}.sidebar{position:static}.dashgrid{grid-template-columns:1fr}}
-@media(max-width:560px){.nav{height:62px}.navbtns .outline{display:none}.grid,.stats,.authgrid,.role-options{grid-template-columns:1fr}.welcome{align-items:flex-start;flex-direction:column}.hero{padding:23px}.sectionhead{align-items:flex-start;flex-direction:column}footer .wrap{flex-direction:column}}
+:root{--g:#087f5b;--gd:#07543f;--pale:#eaf6ef;--ink:#17251e;--muted:#64736b;--bg:#f5f8f6;--line:#e1eae4;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}.hidden{display:none!important}.wrap{width:min(1120px,calc(100% - 30px));margin:auto}
+header{background:#ffffffed;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}.nav{height:66px;display:flex;align-items:center;justify-content:space-between;gap:15px}.brand{display:flex;align-items:center;gap:9px;font-weight:850}.mark{display:grid;place-items:center;width:36px;height:36px;border-radius:11px;background:var(--g);color:white}.btn{border:1px solid var(--line);border-radius:10px;padding:9px 14px;font-weight:750;background:white;color:var(--gd)}.primary{background:var(--g);color:white;border-color:var(--g)}.small{padding:6px 10px;font-size:13px}
+main{padding:28px 0 60px}.hero,.panel,.tile,.authbox{background:white;border:1px solid var(--line);border-radius:18px;padding:22px}.hero{background:linear-gradient(120deg,#e9f6ee,#fff);padding:34px}.kicker{font-size:11px;text-transform:uppercase;letter-spacing:1.4px;font-weight:850;color:var(--g)}h1{font-size:clamp(30px,5vw,48px);line-height:1.1;margin:10px 0}h2{font-size:25px;margin:5px 0 12px}h3{margin:0 0 8px}.muted{color:var(--muted)}.section{margin-top:28px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.tile p{color:var(--muted);margin:4px 0}.tag{display:inline-block;background:var(--pale);color:var(--gd);padding:4px 9px;border-radius:30px;font-size:11px;font-weight:800;margin-bottom:8px}
+.auth-wrap{max-width:700px;margin:auto}.field{display:grid;gap:5px;margin:12px 0}.field label{font-weight:750;font-size:13px}.field input,.field select,.field textarea,.filters input,.filters select{width:100%;padding:11px;border:1px solid #d6e2da;border-radius:9px;background:#fbfdfb}.roles{display:flex;gap:12px;flex-wrap:wrap}.notice,.success,.error{padding:11px 13px;border-radius:10px;margin:12px 0;font-size:13px}.notice{background:#fff8e7;color:#72530b}.success{background:var(--pale);color:var(--gd)}.error{background:#fff0ef;color:#9b2c22}
+.portal{display:grid;grid-template-columns:210px 1fr;gap:17px;align-items:start}.sidebar{background:white;border:1px solid var(--line);border-radius:15px;padding:13px;position:sticky;top:80px}.sideitem{display:block;width:100%;text-align:left;border:0;background:transparent;padding:10px;border-radius:9px;color:#4d5d54;font-weight:700;margin:2px 0}.sideitem.active,.sideitem:hover{background:var(--pale);color:var(--gd)}.content{min-width:0}.welcome{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:15px}.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}.op-card{background:white;border:1px solid var(--line);border-radius:14px;padding:16px}.op-card p{color:var(--muted);margin:5px 0}.op-meta{font-size:12px;color:var(--muted);margin:8px 0}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.filters{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:9px;margin:14px 0}.empty{padding:25px;text-align:center;background:white;border:1px dashed #bfd2c5;border-radius:13px;color:var(--muted)}.status{font-size:11px;font-weight:800;border-radius:20px;padding:4px 8px;background:#eef2ef}.status.pending{background:#fff4d8;color:#805c00}.status.approved{background:#e5f5eb;color:#07543f}
+footer{padding:24px 0;background:#10291f;color:#d9e8df;font-size:13px}
+@media(max-width:760px){.grid{grid-template-columns:1fr 1fr}.portal{grid-template-columns:1fr}.sidebar{position:static}.cards{grid-template-columns:1fr}}
+@media(max-width:520px){.grid,.filters{grid-template-columns:1fr}.nav{height:auto;min-height:62px;flex-wrap:wrap;padding:8px 0}.hero{padding:22px}.welcome{align-items:flex-start;flex-direction:column}}
 </style>
 </head>
 <body>
-<div class="top">A growing platform for students, job seekers and opportunity providers</div>
-<header><div class="wrap nav">
-<a class="brand" href="#" onclick="showHome();return false" style="text-decoration:none;color:inherit"><span class="mark">N</span>Next Door Opportunities</a>
-<nav><a href="#discover">Discover</a><a href="#academy">Learning</a><a href="#how">How it works</a></nav>
-<div class="navbtns"><button class="btn outline" onclick="showAuth('login')">Log in</button><button class="btn primary" onclick="showAuth('signup')">Create account</button></div>
-</div></header>
+<header><div class="wrap nav"><div class="brand"><span class="mark">N</span>Next Door Opportunities</div><div><button class="btn" id="navLogin">Log in</button> <button class="btn primary" id="navSignup">Create account</button></div></div></header>
 <main class="wrap">
 <section id="homeView">
-<div class="hero">
-<div><div class="kicker">Discover · Learn · Grow</div><h1>Your next opportunity could be <span>closer than you think.</span></h1><p>Find scholarships, grants, internships, remote jobs and practical learning resources in one place. Built with African students and young professionals in mind.</p><button class="btn primary" onclick="showAuth('signup')">Create your free account →</button> <button class="btn outline" onclick="document.getElementById('discover').scrollIntoView({behavior:'smooth'})">Explore opportunities</button></div>
-<div class="hero-art"><b>Explore pathways</b><div class="mini"><div class="ico">🎓</div><div><b>Scholarships & funding</b><div class="muted">Study support and fellowships</div></div></div><div class="mini"><div class="ico">💼</div><div><b>Jobs & internships</b><div class="muted">Build your professional journey</div></div></div><div class="mini"><div class="ico">🌱</div><div><b>Skills & learning</b><div class="muted">Develop practical skills</div></div></div></div>
-</div>
-<div class="section" id="discover"><div class="sectionhead"><div><div class="kicker">Explore opportunities</div><h2>Find a door worth opening.</h2><div class="muted">Browse by the path you want to pursue.</div></div></div>
-<div class="grid">
-<div class="tile"><div class="ico">🎓</div><h3>Scholarships</h3><p>Undergraduate and postgraduate funding opportunities.</p></div>
-<div class="tile"><div class="ico">💡</div><h3>Grants & fellowships</h3><p>Support for research, ideas and meaningful projects.</p></div>
-<div class="tile"><div class="ico">🚀</div><h3>Internships</h3><p>Gain experience and build professional networks.</p></div>
-<div class="tile"><div class="ico">🌍</div><h3>Remote jobs</h3><p>Discover roles and work opportunities online.</p></div>
-<div class="tile"><div class="ico">📚</div><h3>Learning academy</h3><p>Practical courses, resources and career skills.</p></div>
-<div class="tile"><div class="ico">🤝</div><h3>Community</h3><p>Share information and grow with others.</p></div>
-</div></div>
-<div class="section" id="academy"><div class="sectionhead"><div><div class="kicker">Learning academy</div><h2>Build skills that move you forward.</h2></div></div><div class="grid"><div class="tile"><span class="tag">Learning path</span><h3>AI & data annotation</h3><p>Labelling, transcription and AI evaluation.</p></div><div class="tile"><span class="tag">Learning path</span><h3>Digital & remote work</h3><p>Virtual assistance and customer support.</p></div><div class="tile"><span class="tag">Learning path</span><h3>Business & entrepreneurship</h3><p>Planning, execution and practical skills.</p></div></div></div>
-<div class="section" id="how"><div class="sectionhead"><div><div class="kicker">How it works</div><h2>One account. Your different goals.</h2><p class="muted">Choose the account types that match your goals. You can add more later.</p></div></div><div class="grid"><div class="tile"><h3>01 · Create an account</h3><p>Register once with your email address.</p></div><div class="tile"><h3>02 · Choose your roles</h3><p>Select Student, Job Seeker and/or Opportunity Provider.</p></div><div class="tile"><h3>03 · Switch dashboards</h3><p>Move between the dashboards available to your account.</p></div></div></div>
+<div class="hero"><div class="kicker">Discover · Learn · Grow</div><h1>Your next opportunity could be <span style="color:var(--g)">closer than you think.</span></h1><p class="muted">Find scholarships, grants, internships and remote jobs in one place, with African students and young professionals in mind.</p><button class="btn primary" id="heroSignup">Create your free account</button></div>
+<div class="section"><div class="kicker">Explore pathways</div><h2>Opportunities for your next step</h2><div class="grid"><div class="tile">🎓 <h3>Scholarships</h3><p>Funding for undergraduate and postgraduate study.</p></div><div class="tile">💡 <h3>Grants & fellowships</h3><p>Support for research, ideas and projects.</p></div><div class="tile">🚀 <h3>Internships</h3><p>Build practical experience.</p></div><div class="tile">🌍 <h3>Remote jobs</h3><p>Explore work opportunities online.</p></div><div class="tile">📚 <h3>Learning</h3><p>Develop practical skills.</p></div><div class="tile">🤝 <h3>Community</h3><p>Grow with other opportunity seekers.</p></div></div></div>
+<div class="section"><div class="kicker">Latest listings</div><h2>Recently published opportunities</h2><p class="muted">Sign in to save opportunities and track your applications.</p><div id="publicListings" class="cards"><div class="empty">Loading published opportunities…</div></div></div>
 </section>
-
-<section id="authView" class="hidden auth-wrap">
-<div class="authbox">
-<button class="btn outline small" onclick="showHome()">← Back to website</button>
-<div class="kicker" style="margin-top:20px">Member access</div><h2 id="authTitle">Create your account</h2><p class="muted" id="authIntro">Use one account for all your goals on Next Door Opportunities.</p>
-<form id="authForm">
-<div class="authgrid"><div class="field"><label for="fullName">Full name</label><input id="fullName" autocomplete="name" required placeholder="Your full name"></div><div class="field"><label for="email">Email address</label><input id="email" type="email" autocomplete="email" required placeholder="you@example.com"></div></div>
-<div class="field"><label for="password">Password</label><input id="password" type="password" minlength="8" autocomplete="new-password" required placeholder="At least 8 characters"></div>
-<div id="rolesArea"><b>Which account types do you need?</b><p class="muted" style="font-size:13px;margin:3px 0">Select one or more. You can request additional roles later.</p>
-<div class="role-options">
-<label class="role-option"><input type="checkbox" name="roles" value="student"><span><b>🎓 Student</b><small>Scholarships, grants, internships and learning</small></span></label>
-<label class="role-option"><input type="checkbox" name="roles" value="jobseeker"><span><b>💼 Job Seeker</b><small>Jobs, CV support and career growth</small></span></label>
-<label class="role-option"><input type="checkbox" name="roles" value="provider"><span><b>🏢 Opportunity Provider</b><small>Publish opportunities after approval</small></span></label>
-</div></div>
-<div class="notice">Administrator access is not available through public registration. Admin accounts must be assigned securely by the platform owner. Opportunity providers must be approved before publishing listings.</div>
-<button class="btn primary" id="submitBtn" type="submit">Create account</button>
-</form>
-<div id="authMessage" aria-live="polite"></div>
-<p class="muted" style="font-size:13px;margin-top:18px"><span id="switchText">Already have an account?</span> <a href="#" onclick="toggleAuthMode();return false" style="color:var(--g);font-weight:800" id="switchLink">Log in</a></p>
-</div></section>
-
-<section id="dashboardView" class="hidden">
-<div class="portal">
-<aside class="sidebar"><div class="brand" style="margin:4px 4px 18px"><span class="mark">N</span><span>Workspace</span></div><div class="muted" style="font-size:11px;font-weight:800;letter-spacing:1px;margin:0 10px 8px">YOUR DASHBOARDS</div><div id="roleNav"></div><hr style="border:0;border-top:1px solid var(--line);margin:16px 0"><button class="sideitem" onclick="showHome()">↗ Public website</button><button class="sideitem" onclick="logout()">↪ Sign out</button></aside>
-<div class="content"><div class="welcome"><div><div class="kicker">Member workspace</div><h2 id="welcomeName">Welcome</h2><div class="muted" id="welcomeSub">Your opportunities, all in one place.</div></div><span class="tag" id="roleStatus">Demo account</span></div>
-<div class="role-switch" id="roleSwitch"></div>
-<div class="stats"><div class="stat"><strong id="statOne">0</strong><span id="statOneLabel">Saved opportunities</span></div><div class="stat"><strong id="statTwo">0</strong><span id="statTwoLabel">Applications tracked</span></div><div class="stat"><strong id="statThree">0</strong><span id="statThreeLabel">Profile completion</span></div></div>
-<div class="dashgrid"><div class="panel"><div class="kicker">Your workspace</div><h3 id="dashTitle">Dashboard overview</h3><p class="muted" id="dashDescription">A focused space for your next step.</p><div id="dashItems"></div></div><div class="panel"><div class="kicker">Quick actions</div><h3>Keep moving forward</h3><div id="quickActions"></div><div class="notice" id="providerNotice" style="display:none">Provider access is pending review in this preview. Publishing tools remain locked until verification is complete.</div></div></div>
-<div class="notice">Your account is connected to Firebase Authentication and your profile is stored in Cloud Firestore. Provider publishing remains locked until the platform team verifies your organisation. Never share your password.</div>
-</div></div>
-</section>
-</main>
-<footer><div class="wrap"><div><b>Next Door Opportunities</b><br>Discover. Learn. Grow.</div><div>© <span id="year"></span> Next Door Opportunities · Discover. Learn. Grow.</div></div></footer>
+<section id="authView" class="hidden auth-wrap"><div class="authbox"><button class="btn small" id="backHome">← Back</button><div class="kicker" style="margin-top:15px">Member access</div><h2 id="authTitle">Create your account</h2><form id="authForm"><div id="nameField" class="field"><label>Full name</label><input id="fullName" autocomplete="name" placeholder="Your full name"></div><div class="field"><label>Email address</label><input id="email" type="email" autocomplete="email" required></div><div class="field"><label>Password</label><input id="password" type="password" minlength="8" required></div><div id="rolesArea" class="field"><label>Choose your account type(s)</label><div class="roles"><label><input type="checkbox" name="roles" value="student"> Student</label><label><input type="checkbox" name="roles" value="jobseeker"> Job Seeker</label><label><input type="checkbox" name="roles" value="provider"> Opportunity Provider</label></div><small class="muted">Provider accounts require approval before publishing.</small></div><button class="btn primary" id="authSubmit">Create account</button></form><div id="authMessage"></div><p class="muted"><span id="switchPrompt">Already registered?</span> <a href="#" id="switchAuth">Log in</a></p></div></section>
+<section id="appView" class="hidden"><div class="portal"><aside class="sidebar"><div class="brand" style="margin:5px 4px 15px"><span class="mark">N</span>Workspace</div><div id="roleNav"></div><hr style="border:0;border-top:1px solid var(--line)"><button class="sideitem active" data-page="browse">🔎 Browse opportunities</button><button class="sideitem" data-page="saved">♡ Saved opportunities</button><button class="sideitem" data-page="applications">▤ My applications</button><button class="sideitem" data-page="submit">＋ Submit opportunity</button><button class="sideitem" id="signOut">↪ Sign out</button></aside>
+<div class="content"><div class="welcome"><div><div class="kicker">Member workspace</div><h2 id="welcome">Welcome</h2><div class="muted" id="roleLabel"></div></div><span class="tag">Firebase connected</span></div>
+<div id="browsePage"><div class="kicker">Discover</div><h2>Browse opportunities</h2><div class="filters"><input id="searchBox" placeholder="Search title, organisation or keyword"><select id="categoryFilter"><option value="">All categories</option><option>Scholarship</option><option>Grant</option><option>Internship</option><option>Remote job</option><option>Fellowship</option><option>Training</option></select><select id="locationFilter"><option value="">All locations</option><option>Nigeria</option><option>Africa</option><option>Remote</option><option>International</option></select></div><div id="listingResults" class="cards"><div class="empty">Loading opportunities…</div></div></div>
+<div id="savedPage" class="hidden"><div class="kicker">Your shortlist</div><h2>Saved opportunities</h2><div id="savedResults" class="cards"></div></div>
+<div id="applicationsPage" class="hidden"><div class="kicker">Your progress</div><h2>My applications</h2><div id="applicationResults"></div></div>
+<div id="submitPage" class="hidden"><div class="kicker">For opportunity providers</div><h2>Submit an opportunity</h2><div id="providerGate" class="notice"></div><form id="listingForm" class="panel"><div class="field"><label>Opportunity title</label><input id="listingTitle" required maxlength="120"></div><div class="field"><label>Organisation</label><input id="listingOrg" required maxlength="120"></div><div class="field"><label>Category</label><select id="listingCategory" required><option value="">Choose category</option><option>Scholarship</option><option>Grant</option><option>Internship</option><option>Remote job</option><option>Fellowship</option><option>Training</option></select></div><div class="field"><label>Location</label><input id="listingLocation" required placeholder="e.g. Nigeria, Africa or Remote"></div><div class="field"><label>Short description</label><textarea id="listingDescription" required rows="4" maxlength="1200"></textarea></div><div class="field"><label>Application link (https://)</label><input id="listingUrl" type="url" required placeholder="https://…"></div><div class="field"><label>Deadline (optional)</label><input id="listingDeadline" type="date"></div><button class="btn primary" type="submit" id="listingSubmit">Send for review</button><div id="listingMessage"></div></form><p class="muted">All submissions are reviewed before they appear publicly. Do not submit misleading, paid or fraudulent opportunities.</p></div>
+</div></div></section>
+</main><footer><div class="wrap">Next Door Opportunities · Discover. Learn. Grow.</div></footer>
 <script type="module">
-import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js";
-import { getAuth, createUserWithEmailAndPassword, signInWithEmailAndPassword, signOut, updateProfile, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-auth.js";
-import { getFirestore, doc, setDoc, getDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-firestore.js";
-
-const firebaseConfig = {
-  apiKey: "AIzaSyA1MAnqL0IU_h1jRPNtlXne2AEV0XuvaoI",
-  authDomain: "nextdoor-opportunities.firebaseapp.com",
-  projectId: "nextdoor-opportunities",
-  storageBucket: "nextdoor-opportunities.firebasestorage.app",
-  messagingSenderId: "328128482922",
-  appId: "1:328128482922:web:b1d1a5268147b912e3c413"
-};
-
-const app = initializeApp(firebaseConfig);
-const auth = getAuth(app);
-const db = getFirestore(app);
-const $ = id => document.getElementById(id);
-let authMode = 'signup', currentUser = null, currentRole = '';
-const roleInfo = {
- student:{label:'Student',icon:'🎓',title:'Your academic opportunities',desc:'Discover funding, internships and learning resources that support your education.',stats:['Saved opportunities','Applications tracked','Learning progress'],items:[['Scholarships & grants','Explore funding opportunities for your studies.'],['Internships','Find practical experience and career exposure.'],['Learning academy','Build skills through guided learning paths.']],actions:['Browse scholarships','Explore internships','Continue learning']},
- jobseeker:{label:'Job Seeker',icon:'💼',title:'Your career dashboard',desc:'Find roles, prepare stronger applications and keep track of your career journey.',stats:['Saved jobs','Applications tracked','Profile completion'],items:[['Remote opportunities','Explore remote and entry-level roles.'],['CV & interview resources','Prepare clear, competitive applications.'],['Career development','Build skills employers value.']],actions:['Browse remote jobs','Open CV resources','Track applications']},
- provider:{label:'Opportunity Provider',icon:'🏢',title:'Manage your opportunities',desc:'Prepare and manage listings for review by the Next Door Opportunities team.',stats:['Draft listings','Published listings','Verification'],items:[['Create a listing','Prepare a scholarship, vacancy or internship for review.'],['Manage submissions','Review the status of opportunities you have submitted.'],['Provider profile','Add organisation details to support verification.']],actions:['Prepare a listing','View submission guidance','Complete provider profile']}
-};
-function message(text, kind='notice') { $('authMessage').innerHTML = `<div class="${kind}">${text}</div>`; }
-function friendlyError(error) {
- const code = error?.code || '';
- const map = {
-  'auth/email-already-in-use':'An account with this email already exists. Please log in.',
-  'auth/invalid-email':'Please enter a valid email address.',
-  'auth/weak-password':'Please choose a stronger password with at least 8 characters.',
-  'auth/invalid-credential':'The email or password is incorrect. Please check and try again.',
-  'auth/user-not-found':'No account was found for this email. Please create an account first.',
-  'auth/wrong-password':'The password is incorrect. Please try again.',
-  'auth/too-many-requests':'Too many attempts. Please wait a little and try again.',
-  'permission-denied':'Firebase blocked the profile save. Check that the Firestore security rules have been published.',
-  'unavailable':'The service is temporarily unavailable. Check your internet connection and try again.'
- };
- return map[code] || (error?.message || 'Something went wrong. Please try again.');
-}
-function showHome(){ $('homeView').classList.remove('hidden'); $('authView').classList.add('hidden'); $('dashboardView').classList.add('hidden'); window.scrollTo(0,0); }
-function showAuth(mode){ authMode=mode; $('homeView').classList.add('hidden'); $('dashboardView').classList.add('hidden'); $('authView').classList.remove('hidden'); $('authTitle').textContent=mode==='signup'?'Create your account':'Log in to your account'; $('authIntro').textContent=mode==='signup'?'Use one account for all your goals on Next Door Opportunities.':'Access your saved opportunities and dashboards.'; $('rolesArea').classList.toggle('hidden',mode==='login'); $('fullName').required=mode==='signup'; $('password').autocomplete=mode==='signup'?'new-password':'current-password'; $('submitBtn').textContent=mode==='signup'?'Create account':'Log in'; $('switchText').textContent=mode==='signup'?'Already have an account?':"Don't have an account?"; $('switchLink').textContent=mode==='signup'?'Log in':'Create account'; $('authMessage').innerHTML=''; window.scrollTo(0,0); }
-function toggleAuthMode(){ showAuth(authMode==='signup'?'login':'signup'); }
-async function loadProfile(firebaseUser){
- const snap = await getDoc(doc(db,'users',firebaseUser.uid));
- if (!snap.exists()) throw new Error('Your sign-in succeeded, but your member profile was not found. Please contact the platform team.');
- const data = snap.data();
- const roles = Array.isArray(data.roles) ? data.roles.filter(r=>['student','jobseeker','provider'].includes(r)) : [];
- if (!roles.length) throw new Error('Your account has no valid dashboard assigned. Please contact the platform team.');
- return {uid:firebaseUser.uid,name:data.name || firebaseUser.displayName || 'Member',email:firebaseUser.email,roles,providerStatus:data.providerStatus || null};
-}
-$('authForm').addEventListener('submit', async e=>{
- e.preventDefault();
- const email=$('email').value.trim().toLowerCase(), password=$('password').value;
- $('submitBtn').disabled=true; $('submitBtn').textContent=authMode==='signup'?'Creating account…':'Logging in…'; $('authMessage').innerHTML='';
- try {
-  if(authMode==='signup'){
-   const roles=[...document.querySelectorAll('input[name="roles"]:checked')].map(x=>x.value).filter(r=>['student','jobseeker','provider'].includes(r));
-   if(!roles.length) throw new Error('Please select at least one account type.');
-   const name=$('fullName').value.trim(); if(!name) throw new Error('Please enter your full name.');
-   const credential=await createUserWithEmailAndPassword(auth,email,password);
-   await updateProfile(credential.user,{displayName:name});
-   const profile={uid:credential.user.uid,name,email,roles,providerStatus:roles.includes('provider')?'pending':null,createdAt:serverTimestamp(),updatedAt:serverTimestamp()};
-   await setDoc(doc(db,'users',credential.user.uid),profile);
-   currentUser={uid:credential.user.uid,name,email,roles,providerStatus:profile.providerStatus};
-   enterDashboard(roles[0]);
-  } else {
-   const credential=await signInWithEmailAndPassword(auth,email,password);
-   currentUser=await loadProfile(credential.user);
-   enterDashboard(currentUser.roles[0]);
-  }
- } catch(error) { message(friendlyError(error)); }
- finally { $('submitBtn').disabled=false; $('submitBtn').textContent=authMode==='signup'?'Create account':'Log in'; }
-});
-function enterDashboard(role){
- if(!currentUser || !currentUser.roles.includes(role)) return;
- currentRole=role; $('authView').classList.add('hidden'); $('homeView').classList.add('hidden'); $('dashboardView').classList.remove('hidden');
- $('welcomeName').textContent='Welcome, '+(currentUser.name||'member');
- $('roleNav').innerHTML=currentUser.roles.map(r=>`<button class="sideitem ${r===role?'active':''}" data-role="${r}">${roleInfo[r].icon} ${roleInfo[r].label}</button>`).join('');
- $('roleNav').querySelectorAll('button').forEach(btn=>btn.addEventListener('click',()=>switchRole(btn.dataset.role)));
- renderRole(); window.scrollTo(0,0);
-}
-function switchRole(role){ if(!currentUser?.roles.includes(role)) return; currentRole=role; $('roleNav').innerHTML=currentUser.roles.map(r=>`<button class="sideitem ${r===role?'active':''}" data-role="${r}">${roleInfo[r].icon} ${roleInfo[r].label}</button>`).join(''); $('roleNav').querySelectorAll('button').forEach(btn=>btn.addEventListener('click',()=>switchRole(btn.dataset.role))); renderRole(); }
-function renderRole(){
- const d=roleInfo[currentRole];
- $('roleSwitch').innerHTML=currentUser.roles.map(r=>`<button class="${r===currentRole?'active':''}" data-role="${r}">${roleInfo[r].icon} ${roleInfo[r].label}</button>`).join('');
- $('roleSwitch').querySelectorAll('button').forEach(btn=>btn.addEventListener('click',()=>switchRole(btn.dataset.role)));
- $('dashTitle').textContent=d.title; $('dashDescription').textContent=d.desc; $('welcomeSub').textContent='Currently viewing: '+d.label+' dashboard';
- $('statOneLabel').textContent=d.stats[0]; $('statTwoLabel').textContent=d.stats[1]; $('statThreeLabel').textContent=d.stats[2]; $('statOne').textContent='0'; $('statTwo').textContent='0'; $('statThree').textContent=currentRole==='provider'?(currentUser.providerStatus==='approved'?'Approved':'Pending'):'0%';
- $('dashItems').innerHTML=d.items.map(([a,b])=>`<div class="listrow"><b>${a}</b><br><small>${b}</small></div>`).join('');
- $('quickActions').innerHTML=d.actions.map(a=>`<div class="listrow"><button class="btn outline small" type="button" data-action="${a}">${a} →</button></div>`).join('');
- $('quickActions').querySelectorAll('button').forEach(btn=>btn.addEventListener('click',()=>demoAction(btn.dataset.action)));
- $('providerNotice').style.display=currentRole==='provider'?'block':'none';
- $('providerNotice').textContent=currentUser.providerStatus==='approved'?'Your provider account is approved. Listing tools will be available when publishing features are launched.':'Your provider account is awaiting verification. Publishing tools remain locked until the platform team approves your organisation.';
- $('roleStatus').textContent=currentRole==='provider'?'Provider: '+(currentUser.providerStatus||'pending'):'Firebase account';
-}
-function demoAction(action){ alert(action+' is part of the next development stage. Your Firebase account is connected, but listings and application tracking are not live yet.'); }
-async function logout(){ try { await signOut(auth); currentUser=null; currentRole=''; showHome(); } catch(error) { alert(friendlyError(error)); } }
-onAuthStateChanged(auth, async firebaseUser=>{
- if(firebaseUser && !currentUser){
-  try { currentUser=await loadProfile(firebaseUser); enterDashboard(currentUser.roles[0]); }
-  catch(error){ console.error(error); }
- }
-});
-$('year').textContent=new Date().getFullYear();
-window.showHome=showHome; window.showAuth=showAuth; window.toggleAuthMode=toggleAuthMode; window.logout=logout;
+import {initializeApp} from "https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js";
+import {getAuth,createUserWithEmailAndPassword,signInWithEmailAndPassword,signOut,onAuthStateChanged,updateProfile} from "https://www.gstatic.com/firebasejs/13.5.1/firebase-auth.js";
+import {getFirestore,doc,setDoc,getDoc,collection,query,where,orderBy,getDocs,addDoc,deleteDoc,serverTimestamp} from "https://www.gstatic.com/firebasejs/13.5.1/firebase-firestore.js";
+const firebaseConfig={apiKey:"AIzaSyA1MAnqL0IU_h1jRPNtlXne2AE0VXuvaoI",authDomain:"nextdoor-opportunities.firebaseapp.com",projectId:"nextdoor-opportunities",storageBucket:"nextdoor-opportunities.firebasestorage.app",messagingSenderId:"328128482922",appId:"1:328128482922:web:b1d1a5268147b912e3c413"};
+const app=initializeApp(firebaseConfig),auth=getAuth(app),db=getFirestore(app);
+const $=id=>document.getElementById(id);let mode="signup",member=null,profile=null,allListings=[],savedIds=new Set();
+const safe=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function show(which){["homeView","authView","appView"].forEach(id=>$(id).classList.toggle("hidden",id!==which));window.scrollTo(0,0)}
+function authMessage(t,kind="error"){$("authMessage").innerHTML=`<div class="${kind}">${safe(t)}</div>`}
+function err(e){return ({ "auth/email-already-in-use":"This email is already registered. Please log in.","auth/invalid-credential":"Email or password is incorrect.","auth/weak-password":"Use a stronger password (at least 8 characters).","permission-denied":"Firebase security rules blocked this action. Please check the published Firestore rules."})[e.code]||e.message||"Something went wrong."}
+function authScreen(m){mode=m;show("authView");$("authTitle").textContent=m==="signup"?"Create your account":"Log in";$("nameField").classList.toggle("hidden",m==="login");$("fullName").required=m==="signup";$("rolesArea").classList.toggle("hidden",m==="login");$("authSubmit").textContent=m==="signup"?"Create account":"Log in";$("switchPrompt").textContent=m==="signup"?"Already registered?":"New here?";$("switchAuth").textContent=m==="signup"?"Log in":"Create account";$("authMessage").innerHTML=""}
+$("navLogin").onclick=()=>authScreen("login");$("navSignup").onclick=$("heroSignup").onclick=()=>authScreen("signup");$("backHome").onclick=()=>show("homeView");$("switchAuth").onclick=e=>{e.preventDefault();authScreen(mode==="signup"?"login":"signup")};
+$("authForm").onsubmit=async e=>{e.preventDefault();$("authSubmit").disabled=true;try{let email=$("email").value.trim().toLowerCase(),pw=$("password").value;if(mode==="signup"){let roles=[...document.querySelectorAll('input[name="roles"]:checked')].map(x=>x.value);if(!roles.length)throw Error("Choose at least one account type.");let name=$("fullName").value.trim();if(!name)throw Error("Enter your name.");let cred=await createUserWithEmailAndPassword(auth,email,pw);await updateProfile(cred.user,{displayName:name});profile={uid:cred.user.uid,name,email,roles,providerStatus:roles.includes("provider")?"pending":null};await setDoc(doc(db,"users",cred.user.uid),{...profile,createdAt:serverTimestamp(),updatedAt:serverTimestamp()});member=cred.user;await openApp()}else{let cred=await signInWithEmailAndPassword(auth,email,pw);member=cred.user;await loadProfile();await openApp()}}catch(ex){authMessage(err(ex))}finally{$("authSubmit").disabled=false}};
+async function loadProfile(){let s=await getDoc(doc(db,"users",member.uid));if(!s.exists())throw Error("Your account profile is missing. Contact support.");profile=s.data()}
+function roleName(r){return ({student:"Student",jobseeker:"Job Seeker",provider:"Opportunity Provider"})[r]||r}
+async function openApp(){if(!profile)await loadProfile();$("welcome").textContent="Welcome, "+(profile.name||member.displayName||"Member");$("roleLabel").textContent=(profile.roles||[]).map(roleName).join(" · ");$("roleNav").innerHTML=(profile.roles||[]).map(r=>`<div class="sideitem">${roleName(r)}</div>`).join("");$("providerGate").textContent=profile.roles?.includes("provider")?(profile.providerStatus==="approved"?"Your provider account is approved. Submissions will still be reviewed before publication.":"Your provider account is awaiting verification. You may submit listings for review, but cannot publish directly."):"This form is available to opportunity provider accounts. Sign out and register with the Provider role if you represent an organisation.";show("appView");await loadListings();await loadSaved();await loadApplications();switchPage("browse")}
+function switchPage(p){["browse","saved","applications","submit"].forEach(x=>{$(x+"Page").classList.toggle("hidden",x!==p)});document.querySelectorAll("[data-page]").forEach(b=>b.classList.toggle("active",b.dataset.page===p))}
+document.querySelectorAll("[data-page]").forEach(b=>b.onclick=()=>switchPage(b.dataset.page));
+$("signOut").onclick=async()=>{await signOut(auth);member=null;profile=null;show("homeView")};
+async function loadListings(){try{let q=query(collection(db,"opportunities"),where("status","==","published"),orderBy("createdAt","desc"));let snap=await getDocs(q);allListings=snap.docs.map(d=>({id:d.id,...d.data()}));renderListings();renderPublic()}catch(e){$("listingResults").innerHTML=`<div class="empty">Could not load listings: ${safe(err(e))}</div>`;$("publicListings").innerHTML='<div class="empty">Published opportunities will appear here.</div>'}}
+function card(o){return `<article class="op-card"><span class="tag">${safe(o.category)}</span><h3>${safe(o.title)}</h3><b>${safe(o.organisation)}</b><div class="op-meta">${safe(o.location)}${o.deadline?" · Deadline: "+safe(o.deadline):""}</div><p>${safe(o.description)}</p><div class="actions"><button class="btn small" data-save="${safe(o.id)}">${savedIds.has(o.id)?"♥ Saved":"♡ Save"}</button><button class="btn primary small" data-apply="${safe(o.id)}">Apply / View</button></div></article>`}
+function bindCards(root){root.querySelectorAll("[data-save]").forEach(b=>b.onclick=()=>toggleSave(b.dataset.save));root.querySelectorAll("[data-apply]").forEach(b=>b.onclick=()=>applyTo(b.dataset.apply))}
+function renderListings(){let term=$("searchBox").value.toLowerCase(),cat=$("categoryFilter").value,loc=$("locationFilter").value;let items=allListings.filter(o=>(!cat||o.category===cat)&&(!loc||String(o.location).toLowerCase().includes(loc.toLowerCase()))&&(!term||[o.title,o.organisation,o.description,o.location].join(" ").toLowerCase().includes(term)));$("listingResults").innerHTML=items.length?items.map(card).join(""):'<div class="empty">No published opportunities match your search yet.</div>';bindCards($("listingResults"))}
+function renderPublic(){let items=allListings.slice(0,3);$("publicListings").innerHTML=items.length?items.map(o=>`<article class="op-card"><span class="tag">${safe(o.category)}</span><h3>${safe(o.title)}</h3><b>${safe(o.organisation)}</b><p>${safe(o.location)}</p></article>`).join(""):'<div class="empty">New verified opportunities will appear here as they are published.</div>'}
+["searchBox","categoryFilter","locationFilter"].forEach(id=>$(id).addEventListener("input",renderListings));
+async function loadSaved(){savedIds.clear();let s=await getDocs(collection(db,"users",member.uid,"saved"));s.forEach(d=>savedIds.add(d.id));renderListings()}
+async function toggleSave(id){try{let ref=doc(db,"users",member.uid,"saved",id);if(savedIds.has(id)){await deleteDoc(ref);savedIds.delete(id)}else{await setDoc(ref,{opportunityId:id,savedAt:serverTimestamp()});savedIds.add(id)}renderListings();renderSaved()}catch(e){alert(err(e))}}
+async function renderSaved(){let arr=allListings.filter(o=>savedIds.has(o.id));$("savedResults").innerHTML=arr.length?arr.map(card).join(""):'<div class="empty">You have not saved any opportunities yet.</div>';bindCards($("savedResults"))}
+async function loadApplications(){let s=await getDocs(collection(db,"users",member.uid,"applications"));let rows=s.docs.map(d=>({id:d.id,...d.data()}));$("applicationResults").innerHTML=rows.length?rows.map(a=>`<div class="op-card" style="margin-bottom:10px"><b>${safe(a.title)}</b><div class="op-meta">${safe(a.organisation||"")} · ${safe(a.appliedAtLabel||"Application started")}</div><span class="status">${safe(a.status||"started")}</span></div>`).join(""):'<div class="empty">Your application activity will appear here.</div>'}
+async function applyTo(id){let o=allListings.find(x=>x.id===id);if(!o)return;try{let ref=doc(db,"users",member.uid,"applications",id);await setDoc(ref,{opportunityId:id,title:o.title,organisation:o.organisation||"",status:"started",appliedAt:serverTimestamp(),applicationUrl:o.applicationUrl||""},{merge:true});await loadApplications();switchPage("applications");if(o.applicationUrl&&confirm("Your application has been recorded. Open the organisation's application page now?"))window.open(o.applicationUrl,"_blank","noopener")}catch(e){alert(err(e))}}
+$("listingForm").onsubmit=async e=>{e.preventDefault();if(!profile.roles?.includes("provider")){ $("listingMessage").innerHTML='<div class="error">Only provider accounts can submit opportunities.</div>';return}let url=$("listingUrl").value.trim();if(!url.startsWith("https://")){$("listingMessage").innerHTML='<div class="error">Please use a secure https:// application link.</div>';return}$("listingSubmit").disabled=true;try{await addDoc(collection(db,"opportunities"),{title:$("listingTitle").value.trim(),organisation:$("listingOrg").value.trim(),category:$("listingCategory").value,location:$("listingLocation").value.trim(),description:$("listingDescription").value.trim(),applicationUrl:url,deadline:$("listingDeadline").value||"",status:"pending",providerId:member.uid,createdAt:serverTimestamp(),updatedAt:serverTimestamp()});$("listingMessage").innerHTML='<div class="success">Your opportunity has been submitted for review. It will not appear publicly until approved.</div>';$("listingForm").reset()}catch(ex){$("listingMessage").innerHTML=`<div class="error">${safe(err(ex))}</div>`}finally{$("listingSubmit").disabled=false}};
+onAuthStateChanged(auth,async u=>{if(u&&!member){member=u;try{await loadProfile();await openApp()}catch(e){console.error(e)}}});
+async function renderSaved(){let arr=allListings.filter(o=>savedIds.has(o.id));$("savedResults").innerHTML=arr.length?arr.map(card).join(""):'<div class="empty">You have not saved any opportunities yet.</div>';bindCards($("savedResults"))}
+loadPublicOnly();
+async function loadPublicOnly(){try{let s=await getDocs(query(collection(db,"opportunities"),where("status","==","published"),orderBy("createdAt","desc")));allListings=s.docs.map(d=>({id:d.id,...d.data()}));renderPublic()}catch(e){$("publicListings").innerHTML='<div class="empty">Published opportunities will appear here when available.</div>'}}
 </script>
 </body></html>
