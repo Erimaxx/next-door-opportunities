@@ -70,7 +70,4 @@ async function renderSaved(){let arr=allListings.filter(o=>savedIds.has(o.id));$
 loadPublicOnly();  
 async function loadPublicOnly(){try{let s=await getDocs(query(collection(db,"opportunities"),where("status","==","published"),orderBy("createdAt","desc")));allListings=s.docs.map(d=>({id:d.id,...d.data()}));renderPublic()}catch(e){$("publicListings").innerHTML='<div class="empty">Published opportunities will appear here when available.</div>'}}  
 </script>  
-</body></html>  
-
-
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   
+</body></html>                                                                                                                                                                                                                                                                                                                                                       
